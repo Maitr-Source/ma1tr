@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60">
+  <defs>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0">
+        <animate attributeName="stop-opacity" values="0;0.2;0" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="20%" stop-color="#a78bfa" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#f0abfc" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f0abfc" stop-opacity="0">
+        <animate attributeName="stop-opacity" values="0;0.2;0" dur="4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="60" fill="transparent"/>
+  <line x1="40" y1="30" x2="1160" y2="30" stroke="url(#line)" stroke-width="1.5" filter="url(#glow)"/>
+  <!-- moving spark -->
+  <circle r="3" fill="#67e8f9" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M40,30 L1160,30"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#f0abfc" filter="url(#glow)">
+    <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M1160,30 L40,30"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="5s" begin="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- center diamond -->
+  <g transform="translate(600 30)">
+    <polygon points="0,-8 8,0 0,8 -8,0" fill="#0b0b14" stroke="#c4b5fd" stroke-width="1"/>
+    <polygon points="0,-4 4,0 0,4 -4,0" fill="#c4b5fd" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  <!-- side diamonds -->
+  <g transform="translate(300 30)">
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="none" stroke="#67e8f9" stroke-width="0.8" opacity="0.7"/>
+  </g>
+  <g transform="translate(900 30)">
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="none" stroke="#f0abfc" stroke-width="0.8" opacity="0.7"/>
+  </g>
+</svg>

@@ -11,10 +11,10 @@
 <br/>
 
 <!-- Badges néon -->
-<img src="https://komarev.com/ghpvc/?username=ma1tr&style=for-the-badge&color=7B2FFF&label=VISITEURS&labelColor=0D0221" alt="Compteur de vues"/>
+<img src="https://komarev.com/ghpvc/?username=Maitr-Source&style=for-the-badge&color=7B2FFF&label=VISITEURS&labelColor=0D0221" alt="Compteur de vues"/>
 &nbsp;
-<a href="https://github.com/ma1tr?tab=followers">
-  <img src="https://img.shields.io/github/followers/ma1tr?style=for-the-badge&color=00F5FF&labelColor=0D0221&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
+<a href="https://github.com/Maitr-Source?tab=followers">
+  <img src="https://img.shields.io/github/followers/Maitr-Source?style=for-the-badge&color=00F5FF&labelColor=0D0221&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
 </a>
 &nbsp;
 <img src="https://img.shields.io/badge/STATUS-EN%20LIGNE-39FF14?style=for-the-badge&labelColor=0D0221" alt="Status"/>
@@ -46,21 +46,21 @@ const ma1tr = {
 ## ⚡ Stats GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ma1tr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF00FF&text_color=FFFFFF&ring_color=7B2FFF" alt="Stats GitHub de ma1tr"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Maitr-Source&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF00FF&text_color=FFFFFF&ring_color=7B2FFF" alt="Stats GitHub de ma1tr"/>
   &nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ma1tr&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" alt="Langages les plus utilisés"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maitr-Source&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" alt="Langages les plus utilisés"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ma1tr&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00FF&currStreakLabel=00F5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="Streak GitHub de ma1tr"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Maitr-Source&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00FF&currStreakLabel=00F5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="Streak GitHub de ma1tr"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ma1tr&bg_color=0D1117&color=00F5FF&line=FF00FF&point=FFFFFF&area=true&hide_border=true&custom_title=Graphique%20d%27activit%C3%A9" width="95%" alt="Graphique d'activité"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Maitr-Source&bg_color=0D1117&color=00F5FF&line=FF00FF&point=FFFFFF&area=true&hide_border=true&custom_title=Graphique%20d%27activit%C3%A9" width="95%" alt="Graphique d'activité"/>
 </div>
 
 <br/>
@@ -71,9 +71,9 @@ const ma1tr = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ma1tr/ma1tr/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ma1tr/ma1tr/output/github-snake.svg" />
-    <img alt="Snake animation des contributions" src="https://raw.githubusercontent.com/ma1tr/ma1tr/output/github-snake-dark.svg" width="95%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Maitr-Source/ma1tr/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Maitr-Source/ma1tr/output/github-snake.svg" />
+    <img alt="Snake animation des contributions" src="https://raw.githubusercontent.com/Maitr-Source/ma1tr/output/github-snake-dark.svg" width="95%" />
   </picture>
 </div>
 

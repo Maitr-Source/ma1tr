@@ -4,21 +4,10 @@
       <stop offset="0%" stop-color="#0b0b14"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="s1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="s2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="s3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#f0abfc" stop-opacity="0.4"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%">
-      <feGaussianBlur stdDeviation="28"/>
-    </filter>
+    <linearGradient id="s1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#67e8f9" stop-opacity="0.8"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0.4"/></linearGradient>
+    <linearGradient id="s2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f0abfc" stop-opacity="0.8"/><stop offset="100%" stop-color="#67e8f9" stop-opacity="0.4"/></linearGradient>
+    <linearGradient id="s3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.8"/><stop offset="100%" stop-color="#f0abfc" stop-opacity="0.4"/></linearGradient>
+    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="28"/></filter>
     <filter id="noise">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="noise"/>
       <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.05 0" result="softNoise"/>
@@ -34,39 +23,43 @@
   <g filter="url(#noise)">
     <rect x="50" y="40" width="250" height="180" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="url(#s1)" stroke-width="1.3"/>
   </g>
-  <text x="80" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="30">🔭</text>
-  <text x="80" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#e2e8f0" font-weight="600">Explorer</text>
-  <text x="80" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">Nouvelles idées</text>
-  <text x="80" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">&amp; projets stylés</text>
+  <circle cx="175" cy="115" r="42" fill="#67e8f9" fill-opacity="0.10" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <circle cx="175" cy="115" r="24" fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="175" cy="115" r="5" fill="#67e8f9" opacity="0.9"/>
+  <path d="M175 73 L175 60 M175 157 L175 170 M133 115 L120 115 M217 115 L230 115" stroke="#67e8f9" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="90" y="175" width="170" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="90" y="175" width="95" height="8" rx="4" fill="#67e8f9" fill-opacity="0.45"/>
   <circle cx="265" cy="70" r="5" fill="#67e8f9"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
 
   <!-- card 2 -->
   <g filter="url(#noise)">
     <rect x="330" y="40" width="250" height="180" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="url(#s2)" stroke-width="1.3"/>
   </g>
-  <text x="360" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="30">🌱</text>
-  <text x="360" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#e2e8f0" font-weight="600">Apprendre</text>
-  <text x="360" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">Level up chaque</text>
-  <text x="360" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">jour, sans rush</text>
+  <circle cx="455" cy="115" r="42" fill="#f0abfc" fill-opacity="0.10" stroke="#f0abfc" stroke-opacity="0.5"/>
+  <path d="M455 90 L440 125 L455 118 L470 125 Z" fill="#f0abfc" fill-opacity="0.25" stroke="#f0abfc" stroke-opacity="0.8" stroke-width="1.5"/>
+  <path d="M447 125 L447 140 L455 135 L463 140 L463 125" fill="none" stroke="#f0abfc" stroke-opacity="0.7" stroke-width="1.3"/>
+  <rect x="370" y="175" width="170" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="370" y="175" width="130" height="8" rx="4" fill="#f0abfc" fill-opacity="0.45"/>
   <circle cx="545" cy="70" r="5" fill="#f0abfc"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
 
   <!-- card 3 -->
   <g filter="url(#noise)">
     <rect x="610" y="40" width="250" height="180" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="url(#s3)" stroke-width="1.3"/>
   </g>
-  <text x="640" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="30">🛠️</text>
-  <text x="640" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#e2e8f0" font-weight="600">Builder</text>
-  <text x="640" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">Des trucs cool,</text>
-  <text x="640" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">propres &amp; utiles</text>
+  <circle cx="735" cy="115" r="42" fill="#a78bfa" fill-opacity="0.10" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <path d="M735 88 L742 105 L760 107 L746 120 L750 138 L735 127 L720 138 L724 120 L710 107 L728 105 Z" fill="#a78bfa" fill-opacity="0.25" stroke="#c4b5fd" stroke-opacity="0.8" stroke-width="1.5"/>
+  <rect x="650" y="175" width="170" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="650" y="175" width="150" height="8" rx="4" fill="#a78bfa" fill-opacity="0.45"/>
   <circle cx="825" cy="70" r="5" fill="#a78bfa"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
 
   <!-- card 4 -->
   <g filter="url(#noise)">
     <rect x="890" y="40" width="260" height="180" rx="22" fill="#ffffff" fill-opacity="0.055" stroke="url(#s1)" stroke-width="1.3"/>
   </g>
-  <text x="920" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="30">🎯</text>
-  <text x="920" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#e2e8f0" font-weight="600">Objectif</text>
-  <text x="920" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">Progresser un peu</text>
-  <text x="920" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#94a3b8">chaque jour</text>
+  <circle cx="1020" cy="115" r="42" fill="#86efac" fill-opacity="0.08" stroke="#86efac" stroke-opacity="0.45"/>
+  <polyline points="998,118 1014,134 1044,98" fill="none" stroke="#86efac" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1020" cy="115" r="24" fill="none" stroke="#86efac" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="930" y="175" width="180" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="930" y="175" width="160" height="8" rx="4" fill="#86efac" fill-opacity="0.40"/>
   <circle cx="1115" cy="70" r="5" fill="#86efac"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
 </svg>

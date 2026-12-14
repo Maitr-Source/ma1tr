@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b14"/>
+      <stop offset="100%" stop-color="#16122a"/>
+    </linearGradient>
+    <linearGradient id="sV" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="sC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="sP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.3"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.05 0" result="softNoise"/>
+      <feBlend in="SourceGraphic" in2="softNoise" mode="overlay"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+  <ellipse cx="200" cy="140" rx="220" ry="140" fill="#a78bfa" fill-opacity="0.25" filter="url(#blur)"/>
+  <ellipse cx="950" cy="380" rx="260" ry="150" fill="#67e8f9" fill-opacity="0.2" filter="url(#blur)"/>
+  <ellipse cx="600" cy="260" rx="200" ry="120" fill="#f0abfc" fill-opacity="0.12" filter="url(#blur)"/>
+
+  <!-- polaroid 1 -->
+  <g transform="rotate(-6 210 210)">
+    <rect x="90" y="90" width="240" height="280" rx="10" fill="#f8fafc" fill-opacity="0.92"/>
+    <rect x="105" y="105" width="210" height="190" rx="4" fill="#1a1030"/>
+    <rect x="105" y="105" width="210" height="190" rx="4" fill="url(#bg)" opacity="0.3"/>
+    <circle cx="170" cy="185" r="45" fill="#a78bfa" fill-opacity="0.25" filter="url(#blur)"/>
+    <circle cx="250" cy="220" r="35" fill="#67e8f9" fill-opacity="0.25" filter="url(#blur)"/>
+    <path d="M210 155 L220 178 L245 182 L226 200 L231 225 L210 210 L189 225 L194 200 L175 182 L200 178 Z" fill="#c4b5fd" opacity="0.9"/>
+    <circle cx="165" cy="245" r="10" fill="none" stroke="#67e8f9" stroke-opacity="0.7"/>
+    <circle cx="270" cy="145" r="6" fill="#f0abfc" fill-opacity="0.7"/>
+    <circle cx="135" cy="140" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+  <!-- tape on polaroid 1 -->
+  <g transform="rotate(-22 120 100)">
+    <rect x="80" y="86" width="90" height="28" rx="3" fill="#fdf4ff" fill-opacity="0.25" stroke="#f0abfc" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- polaroid 2 -->
+  <g transform="rotate(5 520 230)">
+    <rect x="400" y="120" width="240" height="280" rx="10" fill="#f8fafc" fill-opacity="0.9"/>
+    <rect x="415" y="135" width="210" height="190" rx="4" fill="#0f172a"/>
+    <ellipse cx="480" cy="220" rx="60" ry="50" fill="#f0abfc" fill-opacity="0.22" filter="url(#blur)"/>
+    <ellipse cx="560" cy="250" rx="50" ry="40" fill="#67e8f9" fill-opacity="0.2" filter="url(#blur)"/>
+    <circle cx="520" cy="225" r="38" fill="none" stroke="#f0abfc" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="520" cy="225" r="18" fill="#f0abfc" fill-opacity="0.2" stroke="#f0abfc" stroke-opacity="0.6"/>
+    <circle cx="520" cy="225" r="4" fill="#fff" opacity="0.9"/>
+    <path d="M560 160 L566 174 L582 176 L570 187 L573 203 L560 193 L547 203 L550 187 L538 176 L554 174 Z" fill="#67e8f9" opacity="0.8"/>
+  </g>
+  <g transform="rotate(18 630 130)">
+    <rect x="590" y="116" width="90" height="28" rx="3" fill="#ecfeff" fill-opacity="0.22" stroke="#67e8f9" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- glass card center-right -->
+  <g transform="rotate(-3 860 200)" filter="url(#noise)">
+    <rect x="700" y="70" width="230" height="300" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="url(#sV)" stroke-width="1.4"/>
+    <rect x="701" y="71" width="228" height="50" rx="21" fill="#a78bfa" fill-opacity="0.10"/>
+    <circle cx="815" cy="180" r="55" fill="none" stroke="#c4b5fd" stroke-opacity="0.25"/>
+    <circle cx="815" cy="180" r="35" fill="none" stroke="#67e8f9" stroke-opacity="0.3"/>
+    <circle cx="815" cy="180" r="15" fill="url(#sV)" fill-opacity="0.35"/>
+    <circle cx="815" cy="180" r="4" fill="#fff" opacity="0.9"/>
+    <path d="M815 125 L815 100 M815 235 L815 260 M760 180 L735 180 M870 180 L895 180" stroke="#c4b5fd" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="740" y="270" width="150" height="60" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#67e8f9" stroke-opacity="0.3"/>
+    <circle cx="775" cy="300" r="14" fill="url(#sC)" fill-opacity="0.5"/>
+    <circle cx="815" cy="300" r="14" fill="url(#sP)" fill-opacity="0.5"/>
+    <circle cx="855" cy="300" r="14" fill="url(#sV)" fill-opacity="0.5"/>
+  </g>
+
+  <!-- small glass tile right -->
+  <g transform="rotate(8 1045 170)">
+    <rect x="960" y="80" width="170" height="170" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="url(#sC)" stroke-width="1.3"/>
+    <polygon points="1045,110 1075,165 1015,165" fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1.5"/>
+    <polygon points="1045,135 1060,165 1030,165" fill="#67e8f9" fill-opacity="0.15"/>
+    <circle cx="1045" cy="195" r="22" fill="none" stroke="#f0abfc" stroke-opacity="0.6"/>
+    <circle cx="1045" cy="195" r="3" fill="#f0abfc" opacity="0.9"/>
+  </g>
+  <g transform="rotate(-12 1000 90)">
+    <rect x="960" y="76" width="80" height="26" rx="3" fill="#fdf4ff" fill-opacity="0.22" stroke="#c4b5fd" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- bottom left glass panel -->
+  <g transform="rotate(2 240 430)" filter="url(#noise)">
+    <rect x="90" y="370" width="300" height="120" rx="20" fill="#ffffff" fill-opacity="0.055" stroke="url(#sP)" stroke-width="1.3"/>
+    <path d="M130 430 C160 390, 200 470, 230 430 C260 390, 300 470, 330 430" fill="none" stroke="#f0abfc" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="130" cy="430" r="4" fill="#f0abfc" opacity="0.9"/>
+    <circle cx="230" cy="430" r="4" fill="#67e8f9" opacity="0.9"/>
+    <circle cx="330" cy="430" r="4" fill="#c4b5fd" opacity="0.9"/>
+  </g>
+
+  <!-- bottom center sticker cluster -->
+  <g transform="translate(520 430)">
+    <circle cx="0" cy="0" r="46" fill="#ffffff" fill-opacity="0.05" stroke="#c4b5fd" stroke-opacity="0.5" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#f0abfc" stroke-opacity="0.35"/>
+    <path d="M0 -18 L5 -5 L18 -5 L7 4 L11 17 L0 9 L-11 17 L-7 4 L-18 -5 L-5 -5 Z" fill="#c4b5fd" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(640 450) rotate(-8)">
+    <rect x="-55" y="-35" width="110" height="70" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="url(#sC)" stroke-width="1.2"/>
+    <circle cx="-18" cy="0" r="14" fill="url(#sC)" fill-opacity="0.45"/>
+    <circle cx="18" cy="0" r="14" fill="url(#sP)" fill-opacity="0.45"/>
+    <circle cx="0" cy="-10" r="10" fill="url(#sV)" fill-opacity="0.45"/>
+  </g>
+
+  <!-- bottom right photo strip -->
+  <g transform="rotate(-4 980 420)">
+    <rect x="820" y="340" width="320" height="130" rx="18" fill="#ffffff" fill-opacity="0.055" stroke="url(#sV)" stroke-width="1.3"/>
+    <rect x="840" y="358" width="80" height="94" rx="8" fill="#1e1b4b" stroke="#c4b5fd" stroke-opacity="0.4"/>
+    <circle cx="880" cy="400" r="22" fill="#a78bfa" fill-opacity="0.25"/>
+    <path d="M880 388 L884 397 L894 398 L886 406 L888 416 L880 410 L872 416 L874 406 L866 398 L876 397 Z" fill="#c4b5fd" opacity="0.9"/>
+
+    <rect x="935" y="358" width="80" height="94" rx="8" fill="#0f1f2a" stroke="#67e8f9" stroke-opacity="0.4"/>
+    <circle cx="975" cy="405" r="20" fill="none" stroke="#67e8f9" stroke-opacity="0.7"/>
+    <circle cx="975" cy="405" r="6" fill="#67e8f9" fill-opacity="0.5"/>
+
+    <rect x="1030" y="358" width="90" height="94" rx="8" fill="#2a1028" stroke="#f0abfc" stroke-opacity="0.4"/>
+    <path d="M1075 385 L1082 400 L1099 402 L1086 414 L1090 431 L1075 421 L1060 431 L1064 414 L1051 402 L1068 400 Z" fill="#f0abfc" opacity="0.8"/>
+  </g>
+
+  <!-- scattered sparkles/stickers -->
+  <path d="M360 90 L367 106 L385 109 L370 121 L374 139 L360 128 L346 139 L350 121 L335 109 L353 106 Z" fill="#c4b5fd" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M700 480 L706 493 L720 495 L709 504 L712 518 L700 509 L688 518 L691 504 L680 495 L694 493 Z" fill="#67e8f9" opacity="0.7">
+    <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.7s" repeatCount="indefinite"/>
+  </path>
+  <g transform="translate(1150 430)">
+    <circle r="22" fill="#ffffff" fill-opacity="0.05" stroke="#f0abfc" stroke-opacity="0.5"/>
+    <path d="M0-10 L2-3 L10-3 L4 2 L6 10 L0 5 L-6 10 L-4 2 L-10-3 L-2-3 Z" fill="#f0abfc" opacity="0.8"/>
+  </g>
+  <g transform="translate(70 340) rotate(12)">
+    <rect x="-28" y="-14" width="56" height="28" rx="8" fill="#ffffff" fill-opacity="0.07" stroke="#67e8f9" stroke-opacity="0.5"/>
+    <circle cx="0" cy="0" r="5" fill="#67e8f9" opacity="0.7"/>
+  </g>
+</svg>
